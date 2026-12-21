@@ -1,1 +1,2 @@
-f=require('fs'),[p]=f.globSync`/i*/*`,k=x=>(x.split`\t`[1]??'é').replace(/\d+/g,m=>m.padStart(99,0)),f.writeFileSync(p.split`in`.join`out`,`${f.readFileSync(p)}`.split`\n`.sort((a,b)=>k(a)<k(b)?-1:k(a)>k(b)).join`\n`)
+f=require('fs'),[p]=f.globSync`/i*/*`,k=x=>(x.split`\t`[1]??'é').replace(/\d+/g,m=>m.padStart(99,0))
+f.writeFileSync(p.split`in`.join`out`,`${f.readFileSync(p)}`.split`\n`.sort((a,b)=>k(a)<k(b)?-1:k(a)>k(b)).join`\n`)
